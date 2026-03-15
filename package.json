@@ -1,0 +1,11 @@
+{
+  "name": "react-app",
+  "version": "1.0.0",
+  "description": "React-journey",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "arun",
+  "license": "ISC"
+}
